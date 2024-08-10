@@ -12,7 +12,8 @@
 
 # Coding Guidelines
 - Avoid changing values of variables, treat them as constants
-- Avoid exceptions, log the error using the `@logger.catch` decorator and return `None` instead
+- Avoid raising exceptions
+    - If external functions raise exceptions, log the error using the `@logger.catch` decorator and return `None` instead
 ```python
 from loguru import logger
 from typing import Optional   # Means the function MAY return None instead of the normal value
@@ -20,7 +21,7 @@ from typing import Optional   # Means the function MAY return None instead of th
 @logger.catch()   # catch the exception and return None, log it if logging is enabled
 def throw_something(throw: bool) -> Optional[int]:
     if throw:
-        raise Exception()   # will not stop the program because of logger.catch()
+        bad_func_that_throws_exception()   # program still runs because of logger.catch()
     else:
         return 3
 ```
