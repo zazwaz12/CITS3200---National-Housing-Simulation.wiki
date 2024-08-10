@@ -60,7 +60,7 @@ def func(param1: dict, param2: str = "hello") -> str:
 
     See Also (THIS PART IS OPTIONAL)
     --------
-    some_other_function: what this function do
+    some_other_function : what this function do
 
     Examples (THIS PART IS OPTIONAL)
     --------
