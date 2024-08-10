@@ -146,6 +146,7 @@ Sometimes the function we want to test uses a function that's difficult to run, 
 ```python
 # example using mockers
 from .context import filename
+import numpy as np
 
 
 class TestFunc1:
