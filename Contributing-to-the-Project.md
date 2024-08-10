@@ -161,7 +161,7 @@ from .context import filename
 import numpy as np
 
 
-class TestFunc1:
+class TestLoadVolume:
 
     # correctly loads a 3D volume from a directory of medical files
     def test_loads_3d_volume_correctly(self, mocker):
