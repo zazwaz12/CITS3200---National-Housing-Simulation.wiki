@@ -12,6 +12,7 @@
 
 # Coding Guidelines
 - Avoid changing values of variables, treat them as constants
+- If there are any bugs because of a function, add a new test case for that bug to make sure it doesn't happen again
 - Avoid raising exceptions
     - If external functions raise exceptions, log the error using the `@logger.catch` decorator and return `None` instead
 ```python
