@@ -12,8 +12,66 @@
 
 # Coding Guidelines
 - Avoid variables, use constants
-- Avoid exceptions, log the error and return `None` instead
+- Avoid exceptions, log the error using the `@logger.catch` decorator and return `None` instead
+```python
+from loguru import logger
+from typing import Optional   # Means the function MAY return None instead of the normal value
 
+@logger.catch()   # catch the exception and return None, log it if logging is enabled
+def throw_something(throw: bool) -> Optional[int]:
+    if throw:
+        raise Exception()   # will not stop the program because of logger.catch()
+    else:
+        return 3
+```
+- Always add type annotations to functions
+```python
+def array_length(arr: numpy.ndarray) -> int:
+    return len(arr)
+```
+- Document EVERY function, use [Pandas-style docstring](https://pandas.pydata.org/docs/development/contributing_docstring.html)
+```python
+def simple_func(a: str) -> str:
+    """ 
+    One-line comment for simple functions is fine, don't need long documentation
+    """
+    return a + ":D"
+
+def func(param1: dict, param2: str = "hello") -> str:
+    """
+    The first line should concisely summarise what the function does
+
+    Next lines will have paragraph(s) describing the function in more depth
+    and describe any caveats (e.g. can't give function numbers less than 3).
+    You can use markdown syntax like **bold**, *italic*, and `code`.
+
+    Parameters
+    ----------
+    param1 : dict
+        Description of the first parameter.
+    param2 : str
+        Description of the second parameter. Default is "hello".
+
+    Returns
+    -------
+    str
+        Description of the return value(s).
+
+    See Also (THIS PART IS OPTIONAL)
+    --------
+    some_other_function: what this function do
+
+    Examples (THIS PART IS OPTIONAL)
+    --------
+    >>> add(2, 2)
+    4
+    >>> add(25, 0)
+    25
+    >>> add(10, -10)
+    0
+    """
+        return ":P"
+```
 
 # Tutorials
 
@@ -162,7 +220,7 @@ my_func7("string")   # ERROR: parameter a in my_func2 must be an int, not a stri
 x = 3
 x = 6
 
-# Annotated, wrong variable type
+# Annotated, trying to change a Final typed variable
 from typing import Final
 
 x: Final[int] = 3    # Final means x is a constant and shouldn't be changed
