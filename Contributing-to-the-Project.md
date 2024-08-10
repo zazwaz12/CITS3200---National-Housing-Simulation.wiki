@@ -1,5 +1,5 @@
 # Content
-1. [Github Collaboration](#github)
+1. [Github Collaboration](#GitHub-Collaboration)
 2. [Coding Guidelines](#coding)
 3. [Tutorials](#tutorials)
     1. [Logging with `loguru`](#Topic4)
