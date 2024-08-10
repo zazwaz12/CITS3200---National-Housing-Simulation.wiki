@@ -64,12 +64,10 @@ def func(param1: dict, param2: str = "hello") -> str:
 
     Examples (THIS PART IS OPTIONAL)
     --------
-    >>> add(2, 2)
-    4
-    >>> add(25, 0)
-    25
-    >>> add(10, -10)
-    0
+    >>> func({}, "hello")
+    ":P"
+    >>> func({'a': 3}, "OuO")
+    ":P"
     """
         return ":P"
 ```
