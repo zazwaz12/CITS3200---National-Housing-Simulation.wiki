@@ -215,6 +215,8 @@ def my_func(a: int) -> int:
 my_literal = "random nonsense"
 
 # Annotated, wrong literal value
+from typing import Literal
+
 my_literal: Literal["success", "error"] = "random nonsense"  # ERROR: my_literal can ONLY have value "success" or "error"
 
 
