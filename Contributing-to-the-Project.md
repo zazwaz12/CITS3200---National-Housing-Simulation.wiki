@@ -45,7 +45,10 @@ def func(param1: dict, param2: str = "hello") -> str:
 
     Next lines will have paragraph(s) describing the function in more depth
     and describe any caveats (e.g. can't give function numbers less than 3).
-    You can use markdown syntax like **bold**, *italic*, and `code`.
+    You can use markdown syntax like **bold**, *italic*, and `code`. Do NOT
+    write any paragraphs if the one-line comment already describes everything
+    we should know about the function (i.e. don't write verbose and duplicate
+    comments).
 
     Parameters
     ----------
