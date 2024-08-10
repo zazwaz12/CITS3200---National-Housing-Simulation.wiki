@@ -25,7 +25,7 @@ def throw_something(throw: bool) -> Optional[int]:
     else:
         return 3
 ```
-- Always add type annotations to functions
+- Always add type annotations to functions and variables
 ```python
 def array_length(arr: numpy.ndarray) -> int:
     return len(arr)
