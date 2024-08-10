@@ -1,7 +1,7 @@
 # Content
-1. [Github Collaboration](#Topic1)
-2. [Coding Guidelines](#Topic2)
-3. [Tutorials](#Topic3)
+1. [Github Collaboration](#github)
+2. [Coding Guidelines](#coding)
+3. [Tutorials](#tutorials)
     1. [Logging with `loguru`](#Topic4)
     2. [Writing Test Cases with `pytest`](#Topic5)
     3. [Type Checking with `pyright`](#Topic6)
