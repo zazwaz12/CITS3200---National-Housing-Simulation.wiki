@@ -1,10 +1,10 @@
 # Content
 1. [Github Collaboration](#GitHub-Collaboration)
-2. [Coding Guidelines](#coding)
-3. [Tutorials](#tutorials)
-    1. [Logging with `loguru`](#Topic4)
-    2. [Writing Test Cases with `pytest`](#Topic5)
-    3. [Type Checking with `pyright`](#Topic6)
+2. [Coding Guidelines](#Coding-Guidelines)
+3. [Tutorials](#Tutorials)
+    1. [Logging with `loguru`](#Logging-with-`loguru`)
+    2. [Writing Test Cases with `pytest`](#Writing-Test-Cases-with-`pytest`)
+    3. [Type Checking with `pyright`](#Type-Checking-with-`pyright`)
 
 
 # GitHub Collaboration
