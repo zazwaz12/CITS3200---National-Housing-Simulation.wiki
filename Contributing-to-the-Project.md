@@ -11,7 +11,7 @@
 **TODO**
 
 # Coding Guidelines
-- Avoid variables, use constants
+- Avoid changing values of variables, treat them as constants
 - Avoid exceptions, log the error using the `@logger.catch` decorator and return `None` instead
 ```python
 from loguru import logger
