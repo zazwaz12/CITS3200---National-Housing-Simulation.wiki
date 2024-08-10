@@ -10,6 +10,15 @@
 # GitHub Collaboration
 **TODO**
 
+## Merging Updates from `main`
+To get the updated commits from `main` into the current branch...
+```bash
+git checkout main   # go to main
+git pull      # get latest changes from github
+git checkout <branch>   # go back to the branch you were on
+git merge main   # merge updated changes from main into this branch
+```
+
 # Coding Guidelines
 - Avoid changing values of variables, treat them as constants
 - If there are any bugs because of a function, add a new test case for that bug to make sure it doesn't happen again
