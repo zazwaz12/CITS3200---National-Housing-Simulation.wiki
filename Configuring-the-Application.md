@@ -6,7 +6,7 @@ This file contains the configuration settings for the NHS project. It uses YAML 
 
 | Option | Description | Example |
 |--------|-------------|---------|
-| `logging.log_file` | Path and naming convention for logs (including timestamp) | `"./logs/out_{time}.log"` |
+| `logging.log_file` | Path and naming convention for logs (including timestamp). You can additionally specify one of `"stdout", "stderr"` to log to standard output/error instead. | `"./logs/out_{time}.log"` |
 | `logging.format` | Format string for log messages | `"{time:YYYY-MM-DD at HH:mm:ss} {level} {message}"` |
 | `logging.backtrace` | TRUE for detailed backtrace logging for debugging | `true` |
 | `logging.diagnose` | Whether to include extra diagnostic information | `true` |
